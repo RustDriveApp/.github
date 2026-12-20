@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/RustDriveApp/.github/main/profile/assets/banner.svg" alt="RustDrive — your Telegram channel, mounted as a real Windows drive" width="100%">
+  <img src="https://raw.githubusercontent.com/RustDriveApp/.github/main/profile/assets/banner.png" alt="RustDrive — your Telegram channel, mounted as a real Windows drive" width="100%">
 </p>
 
 <p align="center">
