@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-label="RustDrive — your Telegram channel, mounted as a real Windows drive">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#05070f"/>
+      <stop offset="0.55" stop-color="#071426"/>
+      <stop offset="1" stop-color="#0a2140"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#63d8ff"/>
+      <stop offset="0.5" stop-color="#2f9bff"/>
+      <stop offset="1" stop-color="#0b63f6"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.02"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#2f9bff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#2f9bff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#63d8ff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#63d8ff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#8ecbff" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="400" fill="url(#bg)"/>
+  <rect width="1280" height="400" fill="url(#grid)"/>
+  <ellipse cx="1040" cy="70" rx="330" ry="220" fill="url(#glowA)" filter="url(#soft)"/>
+  <ellipse cx="170" cy="360" rx="300" ry="180" fill="url(#glowB)" filter="url(#soft)"/>
+
+  <!-- Logo tile -->
+  <rect x="72" y="96" width="112" height="112" rx="26" fill="#0b1220" stroke="#2f9bff" stroke-opacity="0.45"/>
+  <image x="84" y="108" width="88" height="88" href="logo.png"/>
+
+  <!-- Wordmark -->
+  <text x="216" y="168" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="64" font-weight="700" fill="#f4f8ff" letter-spacing="-1.5">RustDrive</text>
+  <text x="218" y="212" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="23" fill="#a9c4e4">Your Telegram channel, mounted as a real Windows drive.</text>
+
+  <!-- Pills -->
+  <g font-family="Segoe UI, Inter, Arial, sans-serif" font-size="16" font-weight="600">
+    <rect x="218" y="248" width="104" height="38" rx="19" fill="#ffffff" fill-opacity="0.06" stroke="#8ecbff" stroke-opacity="0.22"/>
+    <text x="270" y="273" text-anchor="middle" fill="#bfe3ff">WinFsp</text>
+    <rect x="334" y="248" width="112" height="38" rx="19" fill="#ffffff" fill-opacity="0.06" stroke="#8ecbff" stroke-opacity="0.22"/>
+    <text x="390" y="273" text-anchor="middle" fill="#bfe3ff">MTProto</text>
+    <rect x="458" y="248" width="132" height="38" rx="19" fill="#ffffff" fill-opacity="0.06" stroke="#8ecbff" stroke-opacity="0.22"/>
+    <text x="524" y="273" text-anchor="middle" fill="#bfe3ff">Rust + egui</text>
+    <rect x="602" y="248" width="132" height="38" rx="19" fill="#ffffff" fill-opacity="0.06" stroke="#8ecbff" stroke-opacity="0.22"/>
+    <text x="668" y="273" text-anchor="middle" fill="#bfe3ff">Apache-2.0</text>
+  </g>
+
+  <!-- Drive card -->
+  <g transform="translate(838 74)">
+    <rect width="372" height="252" rx="26" fill="url(#card)" stroke="#9fd4ff" stroke-opacity="0.18"/>
+    <rect x="1" y="1" width="370" height="46" rx="25" fill="#ffffff" fill-opacity="0.04"/>
+    <circle cx="26" cy="24" r="5" fill="#ff6b6b" fill-opacity="0.8"/>
+    <circle cx="44" cy="24" r="5" fill="#ffd166" fill-opacity="0.8"/>
+    <circle cx="62" cy="24" r="5" fill="#6ee7a8" fill-opacity="0.8"/>
+    <text x="330" y="29" text-anchor="end" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="13" fill="#9db8d6">This PC</text>
+
+    <g font-family="Segoe UI, Inter, Arial, sans-serif">
+      <rect x="24" y="72" width="54" height="40" rx="9" fill="url(#blue)" fill-opacity="0.18" stroke="#63d8ff" stroke-opacity="0.45"/>
+      <path d="M36 88h30M36 96h20" stroke="#63d8ff" stroke-width="3" stroke-linecap="round" stroke-opacity="0.9"/>
+      <text x="94" y="99" font-size="22" font-weight="700" fill="#f4f8ff">RustDrive (W:)</text>
+      <text x="94" y="121" font-size="13" fill="#9db8d6">Local disk · 1 PB available</text>
+
+      <rect x="24" y="144" width="324" height="8" rx="4" fill="#ffffff" fill-opacity="0.08"/>
+      <rect x="24" y="144" width="236" height="8" rx="4" fill="url(#blue)"/>
+      <text x="24" y="178" font-size="13" fill="#9db8d6">Telegram-backed storage</text>
+      <text x="348" y="178" text-anchor="end" font-size="13" fill="#6ee7a8">● connected</text>
+
+      <rect x="24" y="198" width="324" height="34" rx="10" fill="#071426" stroke="#8ecbff" stroke-opacity="0.18"/>
+      <text x="42" y="220" font-size="13" fill="#7fa6cc">W:\</text>
+      <text x="80" y="220" font-size="13" fill="#d8e9fb">family-photos-2026.zip</text>
+      <text x="332" y="220" text-anchor="end" font-size="13" fill="#63d8ff">↑ streaming</text>
+    </g>
+  </g>
+</svg>
